@@ -19,10 +19,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0027-remove-element) |
+| [0125-valid-palindrome](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0125-valid-palindrome) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0653-two-sum-iv-input-is-a-bst) |
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0125-valid-palindrome) |
 | [0257-binary-tree-paths](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0257-binary-tree-paths) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0402-remove-k-digits](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0402-remove-k-digits) |
