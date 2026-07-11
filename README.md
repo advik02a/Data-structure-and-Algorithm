@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0050-powx-n) |
 | [0204-count-primes](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0204-count-primes) |
 | [0326-power-of-three](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0509-fibonacci-number) |
 ## Array
 |  |
@@ -238,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0222-count-complete-tree-nodes) |
+| [0342-power-of-four](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0342-power-of-four) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -277,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0050-powx-n](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0050-powx-n) |
 | [0326-power-of-three](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
