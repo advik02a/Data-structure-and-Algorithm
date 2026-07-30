@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0125-valid-palindrome) |
+| [0127-word-ladder](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0127-word-ladder) |
 | [0151-reverse-words-in-a-string](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0151-reverse-words-in-a-string) |
 | [0257-binary-tree-paths](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0257-binary-tree-paths) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0297-serialize-and-deserialize-binary-tree) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0127-word-ladder](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0127-word-ladder) |
 | [0146-lru-cache](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0146-lru-cache) |
 | [0567-permutation-in-string](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0567-permutation-in-string) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0653-two-sum-iv-input-is-a-bst) |
@@ -163,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0112-path-sum) |
+| [0127-word-ladder](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0200-number-of-islands) |
