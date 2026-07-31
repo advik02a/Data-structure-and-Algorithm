@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1020-number-of-enclaves](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1020-number-of-enclaves) |
+| [1631-path-with-minimum-effort](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1631-path-with-minimum-effort) |
 ## Two Pointers
 |  |
 | ------- |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0239-sliding-window-maximum) |
 | [0743-network-delay-time](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0743-network-delay-time) |
 | [0912-sort-an-array](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0912-sort-an-array) |
+| [1631-path-with-minimum-effort](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1631-path-with-minimum-effort) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0993-cousins-in-binary-tree](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0993-cousins-in-binary-tree) |
 | [0994-rotting-oranges](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1020-number-of-enclaves) |
+| [1631-path-with-minimum-effort](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1631-path-with-minimum-effort) |
 ## Binary Tree
 |  |
 | ------- |
@@ -256,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0993-cousins-in-binary-tree) |
 | [1020-number-of-enclaves](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1020-number-of-enclaves) |
+| [1631-path-with-minimum-effort](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1631-path-with-minimum-effort) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -276,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0222-count-complete-tree-nodes) |
+| [1631-path-with-minimum-effort](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1631-path-with-minimum-effort) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -336,6 +341,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1020-number-of-enclaves) |
+| [1631-path-with-minimum-effort](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1631-path-with-minimum-effort) |
 ## Graph Theory
 |  |
 | ------- |
@@ -353,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1020-number-of-enclaves) |
+| [1631-path-with-minimum-effort](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1631-path-with-minimum-effort) |
 ## Merge Sort
 |  |
 | ------- |
