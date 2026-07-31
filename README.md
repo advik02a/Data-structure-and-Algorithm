@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0239-sliding-window-maximum) |
 | [0743-network-delay-time](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0912-sort-an-array](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0912-sort-an-array) |
 | [1631-path-with-minimum-effort](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1631-path-with-minimum-effort) |
 ## Monotonic Queue
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0802-find-eventual-safe-states) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -254,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0802-find-eventual-safe-states) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -267,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0124-binary-tree-maximum-path-sum](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0509-fibonacci-number](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0509-fibonacci-number) |
 | [0542-01-matrix](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0542-01-matrix) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Sorting
 |  |
 | ------- |
@@ -349,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0547-number-of-provinces) |
 | [0743-network-delay-time](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0802-find-eventual-safe-states) |
 ## Matrix
 |  |
@@ -385,4 +390,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0787-cheapest-flights-within-k-stops) |
 <!---LeetCode Topics End-->
