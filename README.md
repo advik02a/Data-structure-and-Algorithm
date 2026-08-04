@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0204-count-primes) |
 | [0239-sliding-window-maximum](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0239-sliding-window-maximum) |
 | [0542-01-matrix](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0542-01-matrix) |
+| [0721-accounts-merge](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0733-flood-fill) |
 | [0877-stone-game](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0877-stone-game) |
 | [0912-sort-an-array](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0912-sort-an-array) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0402-remove-k-digits](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0402-remove-k-digits) |
 | [0567-permutation-in-string](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0567-permutation-in-string) |
+| [0721-accounts-merge](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0721-accounts-merge) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Stack
 |  |
@@ -117,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0146-lru-cache) |
 | [0567-permutation-in-string](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0567-permutation-in-string) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0721-accounts-merge](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0721-accounts-merge) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Linked List
@@ -183,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0662-maximum-width-of-binary-tree) |
+| [0721-accounts-merge](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0785-is-graph-bipartite) |
@@ -258,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0662-maximum-width-of-binary-tree) |
+| [0721-accounts-merge](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0785-is-graph-bipartite) |
@@ -282,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0721-accounts-merge](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0721-accounts-merge) |
 | [0912-sort-an-array](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0912-sort-an-array) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Backtracking
@@ -351,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0547-number-of-provinces) |
+| [0721-accounts-merge](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0721-accounts-merge) |
 | [0785-is-graph-bipartite](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1020-number-of-enclaves) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1319-number-of-operations-to-make-network-connected) |
