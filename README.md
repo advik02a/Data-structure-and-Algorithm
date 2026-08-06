@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0027-remove-element) |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0130-surrounded-regions](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0130-surrounded-regions) |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0027-remove-element) |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0125-valid-palindrome](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0151-reverse-words-in-a-string) |
 | [0567-permutation-in-string](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0567-permutation-in-string) |
