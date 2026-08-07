@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0070-climbing-stairs) |
+| [0202-happy-number](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0204-count-primes) |
 | [0326-power-of-three](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0342-power-of-four) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0125-valid-palindrome](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0151-reverse-words-in-a-string) |
+| [0202-happy-number](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0202-happy-number) |
 | [0567-permutation-in-string](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0567-permutation-in-string) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0653-two-sum-iv-input-is-a-bst) |
 ## String
@@ -120,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0127-word-ladder](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0127-word-ladder) |
 | [0146-lru-cache](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0146-lru-cache) |
+| [0202-happy-number](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0202-happy-number) |
 | [0567-permutation-in-string](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0567-permutation-in-string) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0721-accounts-merge](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0721-accounts-merge) |
@@ -442,4 +445,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
