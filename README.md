@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0204-count-primes) |
 | [0239-sliding-window-maximum](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0239-sliding-window-maximum) |
+| [0322-coin-change](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0322-coin-change) |
 | [0542-01-matrix](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0542-01-matrix) |
 | [0721-accounts-merge](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0733-flood-fill) |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0207-course-schedule) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0322-coin-change](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0322-coin-change) |
 | [0542-01-matrix](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0653-two-sum-iv-input-is-a-bst) |
@@ -297,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0322-coin-change](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0322-coin-change) |
 | [0509-fibonacci-number](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0509-fibonacci-number) |
 | [0542-01-matrix](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0542-01-matrix) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -477,4 +480,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
