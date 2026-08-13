@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0031-next-permutation) |
+| [0046-permutations](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0046-permutations) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -315,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0046-permutations](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0046-permutations) |
 | [0257-binary-tree-paths](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0257-binary-tree-paths) |
 ## Binary Search
 |  |
