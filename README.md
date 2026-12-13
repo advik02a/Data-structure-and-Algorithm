@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0877-stone-game) |
+| [0908-smallest-range-i](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0908-smallest-range-i) |
 ## Array
 |  |
 | ------- |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0877-stone-game) |
 | [0881-boats-to-save-people](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0881-boats-to-save-people) |
 | [0904-fruit-into-baskets](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0904-fruit-into-baskets) |
+| [0908-smallest-range-i](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0908-smallest-range-i) |
 | [0912-sort-an-array](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0912-sort-an-array) |
 | [0994-rotting-oranges](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1004-max-consecutive-ones-iii) |
