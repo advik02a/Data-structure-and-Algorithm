@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0908-smallest-range-i](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0908-smallest-range-i) |
 | [0912-sort-an-array](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0912-sort-an-array) |
 | [0930-binary-subarrays-with-sum](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0930-binary-subarrays-with-sum) |
+| [0941-valid-mountain-array](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0941-valid-mountain-array) |
 | [0994-rotting-oranges](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
