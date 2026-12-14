@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0402-remove-k-digits) |
 | [0567-permutation-in-string](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0567-permutation-in-string) |
 | [0721-accounts-merge](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0721-accounts-merge) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Stack
 |  |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1004-max-consecutive-ones-iii) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Heap (Priority Queue)
 |  |
@@ -151,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0904-fruit-into-baskets) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Linked List
 |  |
 | ------- |
