@@ -365,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0191-number-of-1-bits](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0191-number-of-1-bits) |
 | [0222-count-complete-tree-nodes](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0222-count-complete-tree-nodes) |
 | [0342-power-of-four](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0342-power-of-four) |
 ## Divide and Conquer
@@ -373,6 +374,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0191-number-of-1-bits](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0191-number-of-1-bits) |
 | [0912-sort-an-array](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0912-sort-an-array) |
 ## Binary Search Tree
 |  |
