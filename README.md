@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0721-accounts-merge](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0733-flood-fill) |
 | [0827-making-a-large-island](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0827-making-a-large-island) |
+| [0860-lemonade-change](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0860-lemonade-change) |
 | [0877-stone-game](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0877-stone-game) |
 | [0881-boats-to-save-people](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0881-boats-to-save-people) |
 | [0904-fruit-into-baskets](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0904-fruit-into-baskets) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0402-remove-k-digits](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0402-remove-k-digits) |
 | [0455-assign-cookies](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0881-boats-to-save-people) |
 ## Monotonic Stack
 |  |
