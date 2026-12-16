@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0031-next-permutation) |
 | [0046-permutations](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0046-permutations) |
+| [0055-jump-game](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0055-jump-game) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0055-jump-game) |
 | [0402-remove-k-digits](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0402-remove-k-digits) |
 | [0455-assign-cookies](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0860-lemonade-change) |
@@ -339,6 +341,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0300-longest-increasing-subsequence](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0300-longest-increasing-subsequence) |
