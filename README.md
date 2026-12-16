@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0031-next-permutation) |
+| [0045-jump-game-ii](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0046-permutations) |
 | [0055-jump-game](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0055-jump-game) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0055-jump-game) |
 | [0402-remove-k-digits](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0402-remove-k-digits) |
 | [0455-assign-cookies](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0455-assign-cookies) |
@@ -341,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0124-binary-tree-maximum-path-sum) |
