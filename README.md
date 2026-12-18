@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0239-sliding-window-maximum) |
 | [0300-longest-increasing-subsequence](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0322-coin-change) |
+| [0435-non-overlapping-intervals](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0455-assign-cookies) |
 | [0542-01-matrix](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0542-01-matrix) |
 | [0721-accounts-merge](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0721-accounts-merge) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0055-jump-game) |
 | [0402-remove-k-digits](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0402-remove-k-digits) |
+| [0435-non-overlapping-intervals](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0881-boats-to-save-people) |
@@ -349,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0124-binary-tree-maximum-path-sum](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0300-longest-increasing-subsequence](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0322-coin-change) |
+| [0435-non-overlapping-intervals](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0509-fibonacci-number) |
 | [0542-01-matrix](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0542-01-matrix) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -357,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0435-non-overlapping-intervals](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0455-assign-cookies) |
 | [0721-accounts-merge](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0721-accounts-merge) |
 | [0881-boats-to-save-people](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0881-boats-to-save-people) |
