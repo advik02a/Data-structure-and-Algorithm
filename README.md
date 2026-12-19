@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0130-surrounded-regions](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0130-surrounded-regions) |
+| [0135-candy](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0135-candy) |
 | [0200-number-of-islands](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0204-count-primes) |
 | [0239-sliding-window-maximum](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0239-sliding-window-maximum) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0045-jump-game-ii](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0055-jump-game) |
+| [0135-candy](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0135-candy) |
 | [0402-remove-k-digits](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0402-remove-k-digits) |
 | [0435-non-overlapping-intervals](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0455-assign-cookies) |
