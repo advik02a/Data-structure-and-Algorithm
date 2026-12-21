@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0050-powx-n) |
+| [0069-sqrtx](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0204-count-primes) |
@@ -384,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0069-sqrtx) |
 | [0222-count-complete-tree-nodes](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0222-count-complete-tree-nodes) |
 | [0300-longest-increasing-subsequence](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0300-longest-increasing-subsequence) |
 | [1004-max-consecutive-ones-iii](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1004-max-consecutive-ones-iii) |
@@ -589,4 +591,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0678-valid-parenthesis-string) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
