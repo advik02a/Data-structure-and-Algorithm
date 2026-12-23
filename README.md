@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1631-path-with-minimum-effort](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1631-path-with-minimum-effort) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
 ## Two Pointers
 |  |
 | ------- |
@@ -370,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0787-cheapest-flights-within-k-stops](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0877-stone-game](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0877-stone-game) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
+| [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
 ## Sorting
 |  |
 | ------- |
@@ -484,6 +486,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1020-number-of-enclaves) |
 | [1631-path-with-minimum-effort](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1631-path-with-minimum-effort) |
+| [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
 ## Merge Sort
 |  |
 | ------- |
