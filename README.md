@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0151-reverse-words-in-a-string) |
 | [0202-happy-number](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0202-happy-number) |
 | [0455-assign-cookies](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0455-assign-cookies) |
+| [0541-reverse-string-ii](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0567-permutation-in-string) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0881-boats-to-save-people](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0881-boats-to-save-people) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0402-remove-k-digits](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0424-longest-repeating-character-replacement) |
+| [0541-reverse-string-ii](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0567-permutation-in-string) |
 | [0678-valid-parenthesis-string](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0678-valid-parenthesis-string) |
 | [0721-accounts-merge](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0721-accounts-merge) |
