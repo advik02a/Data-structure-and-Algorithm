@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0204-count-primes) |
 | [0326-power-of-three](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0342-power-of-four) |
+| [0415-add-strings](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0877-stone-game) |
 | [0908-smallest-range-i](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0908-smallest-range-i) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0257-binary-tree-paths) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0402-remove-k-digits](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0402-remove-k-digits) |
+| [0415-add-strings](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0415-add-strings) |
 | [0424-longest-repeating-character-replacement](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0424-longest-repeating-character-replacement) |
 | [0541-reverse-string-ii](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0567-permutation-in-string) |
@@ -433,6 +435,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0415-add-strings](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0415-add-strings) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Enumeration
 |  |
