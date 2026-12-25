@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0050-powx-n) |
+| [0062-unique-paths](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0202-happy-number) |
@@ -364,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0045-jump-game-ii](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0070-climbing-stairs) |
 | [0120-triangle](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0120-triangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -616,4 +618,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0416-partition-equal-subset-sum) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
