@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0877-stone-game) |
 | [0908-smallest-range-i](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0908-smallest-range-i) |
 | [1248-count-number-of-nice-subarrays](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1248-count-number-of-nice-subarrays) |
+| [3894-traffic-signal-color](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3894-traffic-signal-color](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -446,6 +448,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0415-add-strings](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0415-add-strings) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [3842-toggle-light-bulbs](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/3894-traffic-signal-color) |
 ## Enumeration
 |  |
 | ------- |
