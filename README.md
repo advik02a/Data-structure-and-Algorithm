@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
 | [3842-toggle-light-bulbs](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Two Pointers
 |  |
 | ------- |
@@ -608,6 +609,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Quicksort
 |  |
 | ------- |
