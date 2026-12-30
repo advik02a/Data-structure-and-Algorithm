@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1631-path-with-minimum-effort](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1631-path-with-minimum-effort) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3842-toggle-light-bulbs](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
@@ -209,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0992-subarrays-with-k-different-integers](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0992-subarrays-with-k-different-integers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/3842-toggle-light-bulbs) |
 ## Linked List
 |  |
@@ -528,6 +531,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0912-sort-an-array](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0912-sort-an-array) |
 | [0992-subarrays-with-k-different-integers](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0992-subarrays-with-k-different-integers) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Topological Sort
 |  |
 | ------- |
