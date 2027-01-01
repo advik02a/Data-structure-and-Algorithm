@@ -418,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0069-sqrtx](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0069-sqrtx) |
 | [0222-count-complete-tree-nodes](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0300-longest-increasing-subsequence) |
 | [1004-max-consecutive-ones-iii](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1004-max-consecutive-ones-iii) |
 | [1631-path-with-minimum-effort](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/1631-path-with-minimum-effort) |
@@ -653,4 +654,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/advik02a/Data-structure-and-Algorithm/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
